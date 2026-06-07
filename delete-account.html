@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supprimer mon compte — Fricot</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+      color: #1a1a1a;
+      line-height: 1.7;
+      background: #fff;
+    }
+    header { margin-bottom: 40px; }
+    header h1 { font-size: 2rem; color: #e8419a; margin-bottom: 8px; }
+    header p { color: #666; font-size: 0.9rem; }
+    h2 { font-size: 1.1rem; font-weight: 700; margin-top: 36px; margin-bottom: 10px; color: #111; }
+    p { margin-bottom: 12px; color: #333; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 8px; color: #333; }
+    a { color: #e8419a; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .steps { counter-reset: step; list-style: none; padding-left: 0; }
+    .steps li { counter-increment: step; display: flex; gap: 16px; margin-bottom: 16px; align-items: flex-start; }
+    .steps li::before {
+      content: counter(step);
+      background: #e8419a;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .box {
+      background: #fce8f3;
+      border-left: 4px solid #e8419a;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .box p { color: #c0306e; margin: 0; }
+    .data-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .data-table th { background: #f5f5f5; text-align: left; padding: 10px 14px; font-size: 0.9rem; }
+    .data-table td { padding: 10px 14px; border-top: 1px solid #eee; font-size: 0.9rem; color: #444; }
+    .deleted { color: #e03030; font-weight: 600; }
+    footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #eee; font-size: 0.85rem; color: #999; }
+    .badge {
+      display: inline-block;
+      background: #fce8f3;
+      color: #e8419a;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Fricot — Application mobile</div>
+    <h1>Supprimer mon compte</h1>
+    <p>Cette page explique comment supprimer votre compte Fricot et vos données associées.</p>
+  </header>
+
+  <h2>Méthode 1 — Directement depuis l'application (recommandée)</h2>
+  <p>La suppression de compte est disponible directement dans Fricot, sans avoir à nous contacter :</p>
+  <ol class="steps">
+    <li>Ouvrez l'application Fricot</li>
+    <li>Appuyez sur l'icône <strong>engrenage ⚙️</strong> en haut à droite de l'écran d'accueil</li>
+    <li>Faites défiler jusqu'en bas de la page Paramètres</li>
+    <li>Appuyez sur <strong>"Supprimer mon compte"</strong></li>
+    <li>Confirmez deux fois la suppression</li>
+  </ol>
+
+  <div class="box">
+    <p>⚠️ La suppression est <strong>immédiate et irréversible</strong>. Toutes vos données sont effacées définitivement.</p>
+  </div>
+
+  <h2>Méthode 2 — Par email</h2>
+  <p>
+    Si vous n'avez plus accès à l'application, envoyez un email à
+    <a href="mailto:thibaultsardou2@gmail.com">thibaultsardou2@gmail.com</a>
+    avec l'objet <strong>"Suppression de compte Fricot"</strong> en indiquant l'adresse email associée à votre compte.
+    Votre demande sera traitée dans un délai de <strong>7 jours ouvrés</strong>.
+  </p>
+
+  <h2>Données supprimées</h2>
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Type de données</th>
+        <th>Action</th>
+        <th>Délai</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Compte et adresse email</td>
+        <td class="deleted">Supprimé définitivement</td>
+        <td>Immédiat</td>
+      </tr>
+      <tr>
+        <td>Plats et recettes</td>
+        <td class="deleted">Supprimé définitivement</td>
+        <td>Immédiat</td>
+      </tr>
+      <tr>
+        <td>Menus de la semaine</td>
+        <td class="deleted">Supprimé définitivement</td>
+        <td>Immédiat</td>
+      </tr>
+      <tr>
+        <td>Liste de courses</td>
+        <td class="deleted">Supprimé définitivement</td>
+        <td>Immédiat</td>
+      </tr>
+      <tr>
+        <td>Données de groupe partagées</td>
+        <td>Conservées pour les autres membres du groupe</td>
+        <td>Immédiat</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Contact</h2>
+  <p>
+    Pour toute question : <a href="mailto:thibaultsardou2@gmail.com">thibaultsardou2@gmail.com</a>
+  </p>
+
+  <footer>
+    © 2026 Thibault Sardou — Fricot ·
+    <a href="index.html">Politique de confidentialité</a> ·
+    <a href="mailto:thibaultsardou2@gmail.com">Contact</a>
+  </footer>
+
+</body>
+</html>
